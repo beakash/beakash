@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Akash Bhagat</h1>
 
-<h3 align="center">Java Developer | DSA | Web Developer</h3>
+<h3 align="center">Java Developer | DSA | Software Developer</h3>
 
 ```cpp
 class Akash {
